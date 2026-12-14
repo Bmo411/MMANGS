@@ -1,0 +1,26 @@
+services:
+  fight-club:
+    build: .
+    restart: unless-stopped
+    expose:
+      - '8791'
+    environment:
+      NODE_ENV: production
+      PORT: '8791'
+      TRUST_PROXY: '1'
+      DATA_DIR: /app/data
+      WEB_URL: ${WEB_URL:?Configura WEB_URL con el dominio publico HTTPS}
+      EVENT_ID: ${EVENT_ID:-posada-no-gays-02}
+      VOTING_OPEN: ${VOTING_OPEN:-true}
+      SUPABASE_URL: ${SUPABASE_URL:-}
+      SUPABASE_SERVICE_ROLE_KEY: ${SUPABASE_SERVICE_ROLE_KEY:-}
+    volumes:
+      - fight-club-data:/app/data
+    healthcheck:
+      test: ['CMD', 'node', '-e', "fetch('http://127.0.0.1:8791/health').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 15s
+volumes:
+  fight-club-data:

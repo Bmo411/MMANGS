@@ -1,0 +1,23 @@
+{
+  "name": "no-gays-fight-club",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "web",
+    "api"
+  ],
+  "scripts": {
+    "dev:web": "npm run dev --workspace web",
+    "dev:api": "npm run dev --workspace api",
+    "build": "npm run build --workspace web && npm run build --workspace api",
+    "lint": "npm run lint --workspace web && npm run lint --workspace api",
+    "test": "npm test --workspace api",
+    "test:e2e": "playwright test",
+    "start": "npm start --workspace api"
+  },
+  "devDependencies": {
+    "@napi-rs/canvas": "^1.2.1",
+    "@playwright/test": "^1.54.2",
+    "sharp": "^0.35.3"
+  }
+}

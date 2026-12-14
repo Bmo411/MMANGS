@@ -1,0 +1,14 @@
+node_modules/
+dist/
+web/dist/
+api/dist/
+.env
+.env.*
+!.env.example
+api/.env
+data/
+test-results/
+playwright-report/
+artifacts/
+assets/source/
+assets/generated/*.png
