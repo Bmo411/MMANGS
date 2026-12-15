@@ -79,7 +79,7 @@ test("three main events, ten generated posters, all intros, profiles and mobile 
   const artSources = await page
     .locator("img")
     .evaluateAll((images) => images.map((img) => img.getAttribute("src")));
-  expect(artSources.every((src) => src?.startsWith("/images/posters/"))).toBe(
+  expect(artSources.every((src) => src?.startsWith("/images/posters/") || src?.startsWith("/images/offring/"))).toBe(
     true,
   );
   await page
@@ -132,7 +132,10 @@ test("three main events, ten generated posters, all intros, profiles and mobile 
     expect(r.ok()).toBe(true);
     expect(r.headers()["content-type"]).toContain("video/webm");
   }
-  for (const section of [".fight-card", ".fighter-card"])
+  await expect(page.locator(".offring-card")).toHaveCount(10);
+  await page.getByRole("button", { name: "Fotos siguientes", exact: true }).click();
+  await expect.poll(() => page.locator(".offring-rail").evaluate((el) => el.scrollLeft)).toBeGreaterThan(0);
+  for (const section of [".fight-card", ".fighter-card", ".offring-card"])
     for (const item of await page.locator(section).all())
       await item.scrollIntoViewIfNeeded();
   await expect
@@ -146,6 +149,11 @@ test("three main events, ten generated posters, all intros, profiles and mobile 
         ),
     )
     .toBe(true);
+  await page.getByRole("button", { name: "Ver foto generada de Bmo", exact: true }).click();
+  await expect(page.getByRole("dialog", { name: "FUERA DEL RING / BMO" })).toBeVisible();
+  await expect(page.getByRole("link", { name: "DESCARGAR FOTO" })).toHaveAttribute("href", "/images/offring/bmo.webp");
+  await page.keyboard.press("Escape");
+  await page.locator(".offring-section").screenshot({ path: `artifacts/${info.project.name}-offring.png` });
   await page
     .locator("#insights")
     .screenshot({ path: `artifacts/${info.project.name}-insights.png` });

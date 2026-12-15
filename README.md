@@ -59,6 +59,10 @@ Límite deliberado: una participación por navegador, no identidad verificada po
 
 ## Medios
 
+**Fuera del ring** (`#fuera-del-ring`): diez escenas humorísticas nuevas generadas con IA, una por peleador, con carrusel, vista ampliada y descarga. Los originales de referencia no se sirven. Archivos optimizados: `web/public/images/offring/`; prompts y procedencia: [assets/generated/offring-manifest.json](assets/generated/offring-manifest.json). Los másters privados permanecen en `assets/generated/offring-*.png` (ignorados por Git). Para volver a optimizar, ejecutar `node scripts/prepare-offring.mjs` con esos másters disponibles.
+
+El highlight con movimiento de combate continúa pendiente del acceso a generación de video del espacio Runway conectado. [Guion y producción preparada](docs/VIDEO_HIGHLIGHTS.md): cinco cruces para incluir a los diez. No se generó ni se publicó un video de combate, y no se presentan las intros de póster como tal.
+
 Los diez pósters usan generación de imágenes; [dirección de arte y prompts](docs/ART_DIRECTION.md). Cada pelea tiene un teaser **WebM de 7 segundos, 1280×720**, reproducible y descargable en su modal, en `web/public/videos/`. Son imágenes generadas animadas con cámara, partículas y títulos; no contienen movimiento facial generado. El archivo no incluye pista de audio. Si el navegador no puede reproducirlo, se muestra la intro en CSS. Las animaciones CSS respetan `prefers-reduced-motion`.
 
 Regenerar los teasers (requiere FFmpeg con MJPEG y VP9): `npm run build` y `node scripts/render-teasers.mjs`; se puede indicar la ruta mediante `FFMPEG_PATH`.

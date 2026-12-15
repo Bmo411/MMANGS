@@ -1,0 +1,76 @@
+{
+  "generator": "built-in image_gen",
+  "purpose": "Fuera del ring: ficción humorística",
+  "artifacts": [
+    {
+      "id": "pepechuy",
+      "reference": "assets/source/pepechuy.png",
+      "master": "assets/generated/offring-pepechuy.png",
+      "web": "web/public/images/offring/pepechuy.webp",
+      "prompt": "Use case: photorealistic-natural / identity-preserve. Asset: standalone NEW photograph for humorous fictional friends-only fight-night campaign 'Fuera del ring'. Reference input is IDENTITY ONLY: keep that exact person's recognizable facial structure, skin tone and features. Do not reuse original photo background, pose or framing. Scene: wearing his brown baseball cap with funny gold cat ears, seated on a ridiculously tiny red plastic stool in an empty garage gym, dead-serious face while a completely ordinary cat has stolen both enormous red boxing gloves and sits regally on them. He looks at camera with raised eyebrows, cheeks puffed in disbelief. Portrait 3:4 composition, face clearly recognizable and prominent, upper body and funny props entirely legible. Candid Mexican house-party snapshot with direct on-camera flash, warm amber room light, natural skin texture, subtle film grain, intentionally goofy exaggerated expression. Editorial visual quality with casual meme humor, fully clothed, friendly affectionate parody. One main person only. NO text, date, numbers, captions, watermark, brand logos, UI, collage, split panels, nudity, injury or blood. NEW original scene inspired by the user's funny photos, never paste a source face or preserve a source background."
+    },
+    {
+      "id": "paul",
+      "reference": "assets/source/paul.jpg",
+      "master": "assets/generated/offring-paul.png",
+      "web": "web/public/images/offring/paul.webp",
+      "prompt": "Use case: photorealistic-natural / identity-preserve. Asset: standalone NEW photograph for humorous fictional friends-only fight-night campaign 'Fuera del ring'. Reference input is IDENTITY ONLY: keep that exact person's recognizable facial structure, skin tone and features. Do not reuse original photo background, pose or framing. Scene: standing in a cramped Mexican home kitchen in grey polo and giant red padded boxing gloves, aggressively staring down a harmless little microwave while waiting for a mug to heat; scrunching his nose, bulging cheeks and comically clenched grin, looking to camera as if caught rehearsing. Portrait 3:4 composition, face clearly recognizable and prominent, upper body and funny props entirely legible. Candid Mexican house-party snapshot with direct on-camera flash, warm amber room light, natural skin texture, subtle film grain, intentionally goofy exaggerated expression. Editorial visual quality with casual meme humor, fully clothed, friendly affectionate parody. One main person only. NO text, date, numbers, captions, watermark, brand logos, UI, collage, split panels, nudity, injury or blood. NEW original scene inspired by the user's funny photos, never paste a source face or preserve a source background."
+    },
+    {
+      "id": "david",
+      "reference": "assets/source/david.jpg",
+      "master": "assets/generated/offring-david.png",
+      "web": "web/public/images/offring/david.webp",
+      "prompt": "Use case: photorealistic-natural / identity-preserve. Asset: standalone NEW photograph for humorous fictional friends-only fight-night campaign 'Fuera del ring'. Reference input is IDENTITY ONLY: keep that exact person's recognizable facial structure, skin tone and features. Do not reuse original photo background, pose or framing. Scene: curly hair and clear recognizable mustache, backwards red baseball cap, sitting with absurd royal dignity on a towering throne built from stacked white plastic party chairs, holding a tiny gold plastic trophy as a scepter, puffed cheeks and wide-eyed proud expression, backyard Christmas party setting. Portrait 3:4 composition, face clearly recognizable and prominent, upper body and funny props entirely legible. Candid Mexican house-party snapshot with direct on-camera flash, warm amber room light, natural skin texture, subtle film grain, intentionally goofy exaggerated expression. Editorial visual quality with casual meme humor, fully clothed, friendly affectionate parody. One main person only. NO text, date, numbers, captions, watermark, brand logos, UI, collage, split panels, nudity, injury or blood. NEW original scene inspired by the user's funny photos, never paste a source face or preserve a source background."
+    },
+    {
+      "id": "bmo",
+      "reference": "assets/source/bmo.jpg",
+      "master": "assets/generated/offring-bmo.png",
+      "web": "web/public/images/offring/bmo.webp",
+      "prompt": "Use case: photorealistic-natural / identity-preserve. Asset: standalone NEW photograph for humorous fictional friends-only fight-night campaign 'Fuera del ring'. Reference input is IDENTITY ONLY: keep that exact person's recognizable facial structure, skin tone and features. Do not reuse original photo background, pose or framing. Scene: same recognizable man wearing a comically enormous bright blue spiky costume wig and red sports shirt in a garage, a floor fan at maximum speed blasting party streamers into his face, puffed cheeks and determined deadpan stare at the camera; one hand holding a tiny AA battery like his power source, playful intentionally excessive blue aura VFX. Portrait 3:4 composition, face clearly recognizable and prominent, upper body and funny props entirely legible. Candid Mexican house-party snapshot with direct on-camera flash, warm amber room light, natural skin texture, subtle film grain, intentionally goofy exaggerated expression. Editorial visual quality with casual meme humor, fully clothed, friendly affectionate parody. One main person only. NO text, date, numbers, captions, watermark, brand logos, UI, collage, split panels, nudity, injury or blood. NEW original scene inspired by the user's funny photos, never paste a source face or preserve a source background."
+    },
+    {
+      "id": "alan",
+      "reference": "assets/source/alan.png",
+      "master": "assets/generated/offring-alan.png",
+      "web": "web/public/images/offring/alan.webp",
+      "prompt": "Use case: photorealistic-natural / identity-preserve. Asset: standalone NEW photograph for humorous fictional friends-only fight-night campaign 'Fuera del ring'. Reference input is IDENTITY ONLY: keep that exact person's recognizable facial structure, skin tone and features. Do not reuse original photo background, pose or framing. Scene: use ONLY the stocky dark-haired man on the LEFT of reference, exclude the man on right. Wearing navy athletic t-shirt and a tiny party hat, standing in a backyard barbecue with a huge transparent 20-liter water jug as a protein shaker and a ridiculously tiny drinking straw, surprised pursed lips and raised eyebrow at camera. Portrait 3:4 composition, face clearly recognizable and prominent, upper body and funny props entirely legible. Candid Mexican house-party snapshot with direct on-camera flash, warm amber room light, natural skin texture, subtle film grain, intentionally goofy exaggerated expression. Editorial visual quality with casual meme humor, fully clothed, friendly affectionate parody. One main person only. NO text, date, numbers, captions, watermark, brand logos, UI, collage, split panels, nudity, injury or blood. NEW original scene inspired by the user's funny photos, never paste a source face or preserve a source background."
+    },
+    {
+      "id": "sergio",
+      "reference": "assets/source/sergio.jpg",
+      "master": "assets/generated/offring-sergio.png",
+      "web": "web/public/images/offring/sergio.webp",
+      "prompt": "Use case: photorealistic-natural / identity-preserve. Asset: standalone NEW photograph for humorous fictional friends-only fight-night campaign 'Fuera del ring'. Reference input is IDENTITY ONLY: keep that exact person's recognizable facial structure, skin tone and features. Do not reuse original photo background, pose or framing. Scene: same blue headband and sand colored shirt, wearing an absurdly perfect white spa facial mask, two cucumber slices pinned to the blue headband like antennae, holding cucumber slices as if tiny MMA mitts, eyes comically wide, mouth forming a surprised O, ordinary tiled bathroom mirror background, NO actual mirror selfie reuse. Portrait 3:4 composition, face clearly recognizable and prominent, upper body and funny props entirely legible. Candid Mexican house-party snapshot with direct on-camera flash, warm amber room light, natural skin texture, subtle film grain, intentionally goofy exaggerated expression. Editorial visual quality with casual meme humor, fully clothed, friendly affectionate parody. One main person only. NO text, date, numbers, captions, watermark, brand logos, UI, collage, split panels, nudity, injury or blood. NEW original scene inspired by the user's funny photos, never paste a source face or preserve a source background."
+    },
+    {
+      "id": "san",
+      "reference": "assets/source/san.png",
+      "master": "assets/generated/offring-san.png",
+      "web": "web/public/images/offring/san.webp",
+      "prompt": "Use case: photorealistic-natural / identity-preserve. Asset: standalone NEW photograph for humorous fictional friends-only fight-night campaign 'Fuera del ring'. Reference input is IDENTITY ONLY: keep that exact person's recognizable facial structure, skin tone and features. Do not reuse original photo background, pose or framing. Scene: curly hair and yellow blue sports shirt, sitting cross-legged in meditation on an ordinary red plastic party chair in a garage, utterly serene cheeks puckered expression while ten little alarm clocks surround his chair and colorful party streamers hang overhead, a tiny tea cup balanced carefully on his curly head. Portrait 3:4 composition, face clearly recognizable and prominent, upper body and funny props entirely legible. Candid Mexican house-party snapshot with direct on-camera flash, warm amber room light, natural skin texture, subtle film grain, intentionally goofy exaggerated expression. Editorial visual quality with casual meme humor, fully clothed, friendly affectionate parody. One main person only. NO text, date, numbers, captions, watermark, brand logos, UI, collage, split panels, nudity, injury or blood. NEW original scene inspired by the user's funny photos, never paste a source face or preserve a source background."
+    },
+    {
+      "id": "bruno",
+      "reference": "assets/source/bruno.jpg",
+      "master": "assets/generated/offring-bruno.png",
+      "web": "web/public/images/offring/bruno.webp",
+      "prompt": "Use case: photorealistic-natural / identity-preserve. Asset: standalone NEW photograph for humorous fictional friends-only fight-night campaign 'Fuera del ring'. Reference input is IDENTITY ONLY: keep that exact person's recognizable facial structure, skin tone and features. Do not reuse original photo background, pose or framing. Scene: same recognizable dark haired slender man in black t-shirt, reclining on a giant absurd inflatable pink flamingo in a completely dry living room, one boxing glove used as a pillow, sleepy half-closed eyes and dramatically puckered lips toward camera, a small golden participation trophy on side table. Portrait 3:4 composition, face clearly recognizable and prominent, upper body and funny props entirely legible. Candid Mexican house-party snapshot with direct on-camera flash, warm amber room light, natural skin texture, subtle film grain, intentionally goofy exaggerated expression. Editorial visual quality with casual meme humor, fully clothed, friendly affectionate parody. One main person only. NO text, date, numbers, captions, watermark, brand logos, UI, collage, split panels, nudity, injury or blood. NEW original scene inspired by the user's funny photos, never paste a source face or preserve a source background."
+    },
+    {
+      "id": "eduardo",
+      "reference": "assets/source/eduardo.jpg",
+      "master": "assets/generated/offring-eduardo.png",
+      "web": "web/public/images/offring/eduardo.webp",
+      "prompt": "Use case: photorealistic-natural / identity-preserve. Asset: standalone NEW photograph for humorous fictional friends-only fight-night campaign 'Fuera del ring'. Reference input is IDENTITY ONLY: keep that exact person's recognizable facial structure, skin tone and features. Do not reuse original photo background, pose or framing. Scene: same recognizable short dark haired man with glasses in black sports t-shirt, serious experimental chef in a tiny garage gym testing an absurdly miniature punching bag made from a single dangling lime, his fists wearing full-size red gloves, crossed eyes concentrating on the lime and puffed cheeks, warm camera flash. Portrait 3:4 composition, face clearly recognizable and prominent, upper body and funny props entirely legible. Candid Mexican house-party snapshot with direct on-camera flash, warm amber room light, natural skin texture, subtle film grain, intentionally goofy exaggerated expression. Editorial visual quality with casual meme humor, fully clothed, friendly affectionate parody. One main person only. NO text, date, numbers, captions, watermark, brand logos, UI, collage, split panels, nudity, injury or blood. NEW original scene inspired by the user's funny photos, never paste a source face or preserve a source background."
+    },
+    {
+      "id": "mateo",
+      "reference": "assets/source/mateo.jpg",
+      "master": "assets/generated/offring-mateo.png",
+      "web": "web/public/images/offring/mateo.webp",
+      "prompt": "Use case: photorealistic-natural / identity-preserve. Asset: standalone NEW photograph for humorous fictional friends-only fight-night campaign 'Fuera del ring'. Reference input is IDENTITY ONLY: keep that exact person's recognizable facial structure, skin tone and features. Do not reuse original photo background, pose or framing. Scene: use ONLY the young dark wavy haired man on LEFT in couple photo, exclude the woman. Same recognizable face, wearing black athletic jacket holding an enormous bouquet made of red boxing gloves instead of flowers, standing awkwardly at a Christmas party doorway, enormous hopeful puppy-dog eyes and lips pursed in overdone romantic seriousness. Portrait 3:4 composition, face clearly recognizable and prominent, upper body and funny props entirely legible. Candid Mexican house-party snapshot with direct on-camera flash, warm amber room light, natural skin texture, subtle film grain, intentionally goofy exaggerated expression. Editorial visual quality with casual meme humor, fully clothed, friendly affectionate parody. One main person only. NO text, date, numbers, captions, watermark, brand logos, UI, collage, split panels, nudity, injury or blood. NEW original scene inspired by the user's funny photos, never paste a source face or preserve a source background."
+    }
+  ]
+}

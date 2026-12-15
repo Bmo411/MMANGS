@@ -265,6 +265,36 @@ img {
   width: 48%;
   pointer-events: auto;
 }
+.offring-section { padding: 85px 0 65px; border-top: 1px solid #39342d; background: #161411; }
+.offring-toolbar { display: flex; align-items: center; justify-content: space-between; margin: 30px 0 18px; }
+.offring-toolbar > span { font-size: 9px; letter-spacing: 1.5px; color: #b9ae9b; }
+.offring-toolbar > div { display: flex; gap: 12px; }
+.offring-toolbar button { border: 1px solid #524a3e; width: 40px; height: 40px; }
+.offring-toolbar button:hover { background: #ed282d; }
+.offring-rail { display: grid; grid-auto-flow: column; grid-auto-columns: calc((100% - 48px) / 3); gap: 24px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 20px; scrollbar-color: #ed282d #302b25; scrollbar-width: thin; }
+.offring-card { min-width: 0; scroll-snap-align: start; }
+.offring-photo { width: 100%; aspect-ratio: 3 / 4; display: block; position: relative; overflow: hidden; padding: 0; background: #25211b; }
+.offring-photo img { width: 100%; height: 100%; object-fit: cover; }
+.offring-number, .offring-expand { position: absolute; font-size: 8px; letter-spacing: 1px; padding: 8px 10px; background: #0b0a09e8; color: #f0ede5; }
+.offring-number { top: 12px; left: 12px; }
+.offring-expand { right: 12px; bottom: 12px; display: flex; align-items: center; gap: 8px; }
+.offring-caption { padding: 20px 0 12px; }
+.offring-caption > span { color: #ed454a; font-size: 10px; font-weight: 800; text-transform: uppercase; letter-spacing: 1.3px; }
+.offring-caption h3, .offring-modal-caption h3 { font-family: Anton, sans-serif; font-size: clamp(20px, 2.1vw, 29px); margin: 8px 0; font-weight: 400; }
+.offring-caption p, .offring-modal-caption p { color: #c3b7a4; font-size: 12px; line-height: 1.6; }
+.offring-note { color: #9f9483; font-size: 10px; line-height: 1.7; margin-top: 20px; }
+.offring-modal { max-width: 660px; }
+.offring-full { width: 100%; max-height: 65vh; object-fit: contain; display: block; background: #0c0b09; }
+.offring-modal-caption { padding: 20px 24px; }
+.offring-modal-caption small { display: block; color: #9f9483; font-size: 8px; letter-spacing: 1px; margin-top: 18px; }
+@media (max-width: 900px) { .offring-rail { grid-auto-columns: 44%; gap: 18px; } }
+@media (max-width: 600px) {
+  .offring-section { padding: 48px 0; }
+  .offring-rail { grid-auto-columns: 85%; gap: 14px; }
+  .offring-toolbar > span { font-size: 7px; letter-spacing: .7px; }
+  .offring-toolbar button { width: 34px; height: 34px; }
+  .offring-caption h3 { font-size: 25px; }
+}
 .event-clock { border-block: 1px solid #39342d; background: #141311; }
 .event-clock-inner { display: flex; align-items: center; justify-content: space-between; gap: 28px; padding-block: 30px; }
 .event-clock-heading p { font-family: Anton, sans-serif; font-size: clamp(18px, 2vw, 26px); margin: 9px 0 0; }

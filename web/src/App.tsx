@@ -29,6 +29,7 @@ import { Modal } from "./components/Modal";
 import { Portrait as Photo } from "./components/Portrait";
 import { CampaignHero } from "./components/CampaignHero";
 import { EventCountdown } from "./components/EventCountdown";
+import { OffringGallery } from "./components/OffringGallery";
 import { FighterInsights } from "./components/FighterInsights";
 
 const byId = Object.fromEntries(fighters.map((f) => [f.id, f]));
@@ -456,6 +457,7 @@ export default function App() {
             <a href="#insights" onClick={() => setMenuOpen(false)}>
               INSIGHTS
             </a>
+            <a href="#fuera-del-ring" onClick={() => setMenuOpen(false)}>FUERA DEL RING</a>
             <button
               onClick={() => {
                 setModal("pulse");
@@ -796,6 +798,7 @@ export default function App() {
           pulseError={pulseError}
           onPlay={setFaceoff}
         />
+        <OffringGallery />
         <section className="manifesto section-shell">
           <span>UN EVENTO DE NO GAYS SAPI</span>
           <h2>
