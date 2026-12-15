@@ -28,7 +28,7 @@ Guía completa: [docs/COOLIFY.md](docs/COOLIFY.md). Dockerfile y Compose están 
 4. Si se usa archivo local, montar almacenamiento persistente en `/app/data`. Mantener una sola instancia y desactivar despliegues concurrentes/rolling que escriban al mismo archivo. Para varias instancias usar Supabase.
 5. Para Supabase: ejecutar el esquema y configurar `SUPABASE_URL` + `SUPABASE_SERVICE_ROLE_KEY` solo en servidor.
 
-El repositorio local no se ha publicado ni desplegado a un servidor externo. No se han usado credenciales de otros proyectos.
+Publicado en **[mmangs.blueberrieslab.com](https://mmangs.blueberrieslab.com)** desde **[Bmo411/MMANGS](https://github.com/Bmo411/MMANGS)**. Despliegue verificado el 15 de diciembre de 2026: HTTPS, API, diez pósters, diez intros y almacenamiento persistente tras redeploy. El panel es [coolify.blueberrieslab.com](https://coolify.blueberrieslab.com).
 
 ## Editar cartelera y fotos
 

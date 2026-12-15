@@ -18,7 +18,7 @@ Configurar dominio HTTPS y estas variables de ejecución:
 
 Sin Supabase: agregar **Persistent Storage → Volume Mount**, destino `/app/data`. Una sola instancia; impedir que dos despliegues escriban simultáneamente al archivo. No usar múltiples servidores o réplicas con este modo. La cuenta `node` del contenedor necesita permisos de escritura en ese volumen (UID 1000). Programar respaldo de la carpeta desde Coolify. No incluir `data/` en el repositorio.
 
-Healthcheck: GET `/health`, puerto `8791`, intervalo 30 segundos. Dockerfile incluye healthcheck y usuario sin privilegios. No necesita variables de build ni un segundo dominio para la API.
+Healthcheck: GET `http://127.0.0.1:8791/health`. Usar explícitamente `127.0.0.1`: `localhost` puede resolver por IPv6, mientras la aplicación escucha en IPv4. Dockerfile incluye healthcheck y usuario sin privilegios. No necesita variables de build ni un segundo dominio para la API.
 
 ## Opción B: Docker Compose
 
@@ -36,6 +36,24 @@ Antes de producción verificar: página e imágenes, `/health`, guardar y editar
 
 **Confirmado localmente:** build React/API, pruebas de API, flujo de quiniela y revisión responsive según `docs/VALIDATION_V2.md`. La revisión de diez peleas usa `EVENT_ID=posada-no-gays-02`; configurar ese valor al actualizar una aplicación existente.
 
-**Pendiente de verificar en infraestructura:** build de Docker y despliegue real en Coolify (Docker no está instalado en este equipo), conexión real con un proyecto Supabase, DNS/TLS y persistencia tras redeploy. Ningún secreto existente fue leído o reutilizado.
+**Verificado en producción el 15 de diciembre de 2026:** build Docker en Coolify, aplicación saludable, DNS/TLS, endpoints de salud/evento/resultados/quiniela, los veinte archivos de campaña (diez pósters y diez WebM), reproducción de una intro de siete segundos sin errores y cookie HttpOnly/Secure/SameSite=Lax. La cartelera devuelve diez peleadores, diez peleas, tres estelares y dos apariciones por persona. El flujo de guardar/editar quinielas tiene pruebas locales; la comprobación pública no insertó votos ficticios.
+
+**Almacenamiento confirmado:** el usuario `node` pudo escribir mediante `FileStore` en una carpeta de comprobación separada (`/app/data/deployment-check`); ese registro sobrevivió a un redeploy. La quiniela pública conserva sus datos en `/app/data/ballots.json`, separada de esa prueba. Supabase no está configurado ni verificado en este despliegue.
+
+## Despliegue publicado
+
+- Sitio: **https://mmangs.blueberrieslab.com**.
+- Repositorio: **https://github.com/Bmo411/MMANGS**, rama `main`.
+- Panel: **https://coolify.blueberrieslab.com**, proyecto `MMANGS`, entorno `production`, aplicación `mmangs-posada-fight-club`.
+- Código desplegado: `faec1142b85a384307adbc81a0c658e1d62d7ffb`. Las actualizaciones posteriores de esta guía no cambian la aplicación.
+- Build pack Dockerfile, raíz `/`, archivo `/Dockerfile`, puerto `8791`.
+- `WEB_URL=https://mmangs.blueberrieslab.com`; las demás variables siguen la tabla anterior. Sin variables de build.
+- Volumen Docker `tufglm3tp1qtyig7o1y8crpz-mmangs-votes` montado en `/app/data`.
+- Nombre de contenedor consistente, sin rolling updates; una sola instancia que escribe votos.
+- Healthcheck de Coolify habilitado: HTTP GET, host `127.0.0.1`, puerto `8791`, ruta `/health`, estado `200`.
+
+La IP automática `sslip.io` no era accesible desde fuera. El dominio definitivo usa el Cloudflare Tunnel existente del servidor, con una ruta dedicada para MMANGS. El tramo al proxy usa HTTPS con validación del certificado y nombre de servidor `mmangs.blueberrieslab.com`; la ruta `/.well-known/acme-challenge/` llega al puerto HTTP local para la emisión y renovación del certificado. Las rutas anteriores del túnel se conservaron y se respaldó su configuración antes del cambio. No desactivar la validación TLS para resolver fallos de certificado.
+
+Para actualizar: subir cambios a `main` y usar **Redeploy** en la aplicación de Coolify. No se configuró un webhook de GitHub. Mantener el volumen y el `EVENT_ID` al actualizar; programar respaldos del volumen según la operación del servidor.
 
 Fuentes consultadas: [Dockerfile en Coolify](https://coolify.io/docs/applications/builds/dockerfile), [volúmenes persistentes](https://coolify.io/docs/core/persistent-storage/storage-mounts/volume-mounts), [upsert de Supabase](https://supabase.com/docs/reference/javascript/upsert).
