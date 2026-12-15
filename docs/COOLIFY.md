@@ -45,7 +45,7 @@ Antes de producción verificar: página e imágenes, `/health`, guardar y editar
 - Sitio: **https://mmangs.blueberrieslab.com**.
 - Repositorio: **https://github.com/Bmo411/MMANGS**, rama `main`.
 - Panel: **https://coolify.blueberrieslab.com**, proyecto `MMANGS`, entorno `production`, aplicación `mmangs-posada-fight-club`.
-- Código desplegado: `faec1142b85a384307adbc81a0c658e1d62d7ffb`. Las actualizaciones posteriores de esta guía no cambian la aplicación.
+- Lanzamiento inicial: `faec1142b85a384307adbc81a0c658e1d62d7ffb`. Las revisiones posteriores se consultan en el historial de `main` y en Deployment Logs de Coolify.
 - Build pack Dockerfile, raíz `/`, archivo `/Dockerfile`, puerto `8791`.
 - `WEB_URL=https://mmangs.blueberrieslab.com`; las demás variables siguen la tabla anterior. Sin variables de build.
 - Volumen Docker `tufglm3tp1qtyig7o1y8crpz-mmangs-votes` montado en `/app/data`.
@@ -55,5 +55,7 @@ Antes de producción verificar: página e imágenes, `/health`, guardar y editar
 La IP automática `sslip.io` no era accesible desde fuera. El dominio definitivo usa el Cloudflare Tunnel existente del servidor, con una ruta dedicada para MMANGS. El tramo al proxy usa HTTPS con validación del certificado y nombre de servidor `mmangs.blueberrieslab.com`; la ruta `/.well-known/acme-challenge/` llega al puerto HTTP local para la emisión y renovación del certificado. Las rutas anteriores del túnel se conservaron y se respaldó su configuración antes del cambio. No desactivar la validación TLS para resolver fallos de certificado.
 
 Para actualizar: subir cambios a `main` y usar **Redeploy** en la aplicación de Coolify. No se configuró un webhook de GitHub. Mantener el volumen y el `EVENT_ID` al actualizar; programar respaldos del volumen según la operación del servidor.
+
+Revisión de fecha: 18 de diciembre de 2026 a las 20:00, hora de Guadalajara (`2026-12-18T20:00:00-06:00`). El contador usa ese instante absoluto, muestra días/horas/minutos/segundos y queda en cero al llegar la fecha; no modifica el cierre manual de la quiniela. Las diez intros se regeneraron con la fecha corregida y usan una versión en su URL para actualizar la caché de los visitantes.
 
 Fuentes consultadas: [Dockerfile en Coolify](https://coolify.io/docs/applications/builds/dockerfile), [volúmenes persistentes](https://coolify.io/docs/core/persistent-storage/storage-mounts/volume-mounts), [upsert de Supabase](https://supabase.com/docs/reference/javascript/upsert).

@@ -265,6 +265,28 @@ img {
   width: 48%;
   pointer-events: auto;
 }
+.event-clock { border-block: 1px solid #39342d; background: #141311; }
+.event-clock-inner { display: flex; align-items: center; justify-content: space-between; gap: 28px; padding-block: 30px; }
+.event-clock-heading p { font-family: Anton, sans-serif; font-size: clamp(18px, 2vw, 26px); margin: 9px 0 0; }
+.event-clock-heading .eyebrow { font-size: 8px; color: #b9ae9b; }
+.event-clock-digits { display: flex; gap: clamp(12px, 2vw, 28px); }
+.event-clock-digits > div { min-width: 42px; text-align: center; }
+.event-clock-digits b { display: block; font-family: Anton, sans-serif; font-size: clamp(32px, 4vw, 52px); line-height: 1.15; font-variant-numeric: tabular-nums; }
+.event-clock-digits span { display: block; color: #b9ae9b; font-size: 8px; letter-spacing: 1.5px; margin-top: 5px; }
+.event-clock-date { display: flex; flex-direction: column; gap: 8px; text-align: right; }
+.event-clock-date time { font-size: 14px; font-weight: 800; color: #f04b4e; letter-spacing: 1px; }
+.event-clock-date > span { font-size: 9px; letter-spacing: .6px; }
+@media (max-width: 760px) {
+  .event-clock-inner { flex-wrap: wrap; gap: 22px 12px; padding-block: 24px; }
+  .event-clock-heading { flex: 1 1 100%; }
+  .event-clock-heading p { font-size: 23px; }
+  .event-clock-digits { gap: 12px; }
+  .event-clock-digits > div { min-width: 32px; }
+  .event-clock-digits b { font-size: 32px; }
+  .event-clock-digits span { font-size: 7px; letter-spacing: 1px; }
+  .event-clock-date time { font-size: 11px; }
+  .event-clock-date > span { font-size: 7px; letter-spacing: 0; }
+}
 .eyebrow {
   display: flex;
   align-items: center;

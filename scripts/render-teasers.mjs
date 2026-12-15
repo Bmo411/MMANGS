@@ -4,7 +4,7 @@ import { spawn } from "node:child_process";
 import { mkdir, writeFile } from "node:fs/promises";
 import { resolve } from "node:path";
 import { once } from "node:events";
-import { fights, fighters } from "../api/dist/event.js";
+import { event, fights, fighters } from "../api/dist/event.js";
 const root = resolve(import.meta.dirname, "..");
 const output = resolve(root, "web/public/videos");
 await mkdir(output, { recursive: true });
@@ -132,7 +132,7 @@ for (const fight of fights) {
     label(byId[fight.red].name.toUpperCase(), W * 0.265, 560, nameSize);
     label("VS", W * 0.5, 553, 42, "#ed282d");
     label(byId[fight.blue].name.toUpperCase(), W * 0.735, 560, nameSize);
-    label("01 DIC  /  POSADA FIGHT CLUB", W / 2, 617, 19, "#b8ac98", "Barlow");
+    label(`${event.date} ${event.year}  /  POSADA FIGHT CLUB`, W / 2, 617, 19, "#b8ac98", "Barlow");
     ctx.globalAlpha = 1;
     ctx.fillStyle = "#ec282d";
     ctx.fillRect(0, H - 5, W * t, 5);

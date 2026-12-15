@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { ArrowDown, ArrowUpRight, Play } from "lucide-react";
-import { fighters, fights, type Fight } from "../../../api/src/event";
+import { event, fighters, fights, type Fight } from "../../../api/src/event";
 const mainEvents = fights.filter((f) => f.mainEvent);
 const byId = Object.fromEntries(fighters.map((f) => [f.id, f]));
 export function CampaignHero({ onPlay }: { onPlay: (fight: Fight) => void }) {
@@ -57,7 +57,7 @@ export function CampaignHero({ onPlay }: { onPlay: (fight: Fight) => void }) {
           <div className="hero-facts">
             <div>
               <b>
-                01<span>DIC</span>
+                {event.date.split(" ")[0]}<span>DIC {event.year}</span>
               </b>
               <small>
                 LA POSADA

@@ -28,6 +28,7 @@ import { request, type Pulse, type SavedBallot } from "./lib/api";
 import { Modal } from "./components/Modal";
 import { Portrait as Photo } from "./components/Portrait";
 import { CampaignHero } from "./components/CampaignHero";
+import { EventCountdown } from "./components/EventCountdown";
 import { FighterInsights } from "./components/FighterInsights";
 
 const byId = Object.fromEntries(fighters.map((f) => [f.id, f]));
@@ -217,7 +218,7 @@ function Faceoff({ fight, onClose }: { fight: Fight; onClose: () => void }) {
         {!videoFailed ? (
           <video
             className="faceoff-video"
-            src={`/videos/${fight.id}.webm`}
+            src={`/videos/${fight.id}.webm?v=${event.startsAt.slice(0, 10)}`}
             autoPlay
             muted
             playsInline
@@ -244,7 +245,7 @@ function Faceoff({ fight, onClose }: { fight: Fight; onClose: () => void }) {
                 <em>VS</em>
                 {blue.name}
               </h2>
-              <b>01 DIC · POSADA FIGHT CLUB</b>
+              <b>{event.date} {event.year} · POSADA FIGHT CLUB</b>
             </div>
             <div className="faceoff-bottom">
               <span>INTRO ANIMADA · ARTE GENERADO CON IA</span>
@@ -270,7 +271,7 @@ function Faceoff({ fight, onClose }: { fight: Fight; onClose: () => void }) {
           <small>INTRO ANIMADA · ARTE GENERADO CON IA</small>
         </div>
         <div>
-          <a className="text-button" href={`/videos/${fight.id}.webm`} download>
+          <a className="text-button" href={`/videos/${fight.id}.webm?v=${event.startsAt.slice(0, 10)}`} download>
             DESCARGAR TEASER <ArrowDown size={13} />
           </a>
           <button
@@ -406,7 +407,7 @@ export default function App() {
       (f) =>
         `${byId[f.red].name} vs ${byId[f.blue].name}: ${picks[f.id] ? byId[picks[f.id]].name : "por elegir"}`,
     );
-    const text = `Mi quiniela · Posada Fight Club\n${lines.join("\n")}\n01 DIC · No Gays SAPI`;
+    const text = `Mi quiniela · Posada Fight Club\n${lines.join("\n")}\n${event.date} ${event.year} · ${event.timeLabel} · No Gays SAPI`;
     try {
       if (navigator.share)
         await navigator.share({
@@ -436,7 +437,7 @@ export default function App() {
           LA POSADA SE SALIÓ DE CONTROL <Swords size={12} />
         </span>
         <span>
-          01 DIC <span className="announcement-year">/ VOL. 01</span>
+          {event.date} <span className="announcement-year">/ {event.year}</span>
         </span>
       </div>
       <header className="header" id="inicio">
@@ -484,6 +485,7 @@ export default function App() {
       </header>
       <main>
         <CampaignHero onPlay={setFaceoff} />
+        <EventCountdown />
         <div className="ticker" aria-hidden="true">
           <div>
             {Array.from({ length: 4 }, (_, i) => (
@@ -504,7 +506,7 @@ export default function App() {
             <span className="eyebrow">
               <span className="red-line" /> LA CARTELERA OFICIAL
             </span>
-            <span className="edition-label">PFC 001 / 01 DIC</span>
+            <span className="edition-label">PFC 001 / {event.date} {event.year}</span>
           </div>
           <div className="section-heading">
             <h2 id="card-title">
@@ -697,7 +699,7 @@ export default function App() {
               <div className="ticket-bottom">
                 <span>PFC — NO GAYS SAPI</span>
                 <div className="barcode" aria-hidden="true" />
-                <span>01 DIC / ADMIT ONE</span>
+                <span>{event.date} {event.year} / ADMIT ONE</span>
               </div>
             </aside>
           </div>

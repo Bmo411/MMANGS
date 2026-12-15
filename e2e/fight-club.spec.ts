@@ -1,5 +1,17 @@
 import { test, expect } from "@playwright/test";
-import { fights, fighters } from "../api/src/event";
+import { event, fights, fighters } from "../api/src/event";
+test("countdown uses Guadalajara time and stops at zero", async ({ page }) => {
+  await page.clock.install({ time: new Date("2026-12-19T01:59:57Z") });
+  await page.goto("/");
+  const clock = page.getByRole("timer", { name: "Tiempo restante" });
+  await expect(page.locator(".event-clock-date")).toContainText("18 DIC / 2026");
+  await expect(page.locator(".event-clock-date")).toContainText("8:00 P. M.");
+  await expect(clock.locator("b").last()).toHaveText("03");
+  await page.clock.runFor(4000);
+  await expect(page.getByText("LA NOCHE HA LLEGADO", { exact: true })).toBeVisible();
+  await expect(clock.locator("b")).toHaveText(["00", "00", "00", "00"]);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+});
 test("ten picks persist, changes replace one ballot, and insights show real support", async ({
   page,
 }) => {
@@ -87,7 +99,7 @@ test("three main events, ten generated posters, all intros, profiles and mobile 
     .toBeGreaterThan(1);
   await expect(
     page.getByRole("link", { name: "DESCARGAR TEASER" }),
-  ).toHaveAttribute("href", "/videos/david-bmo.webm");
+  ).toHaveAttribute("href", `/videos/david-bmo.webm?v=${event.startsAt.slice(0, 10)}`);
   await page.keyboard.press("Escape");
   await page.getByRole("button", { name: "CÓMO SE JUEGA" }).click();
   await expect(

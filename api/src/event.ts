@@ -27,7 +27,11 @@ export interface Fight {
 export const event = {
   name: "Posada Fight Club",
   host: "No Gays SAPI",
-  date: "01 DIC",
+  date: "18 DIC",
+  year: 2026,
+  startsAt: "2026-12-18T20:00:00-06:00",
+  timeZone: "America/Mexico_City",
+  timeLabel: "8:00 P. M. · GUADALAJARA",
   edition: "VOL. 01",
   lineupVersion: 2,
   fighters,

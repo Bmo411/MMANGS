@@ -1,6 +1,6 @@
 # Posada Fight Club — No Gays SAPI
 
-Página de la posada del **01 de diciembre**. Quiniela de favoritos, sin pagos: diez peleas, tres main events, dos combates por persona, boleto personal, resultados agregados reales, perfiles e intros animadas de cara a cara. Diseño editorial negro, rojo y crema; tipografías y arte generado servidos localmente.
+Página de la posada del **18 de diciembre de 2026 a las 8:00 p. m., hora de Guadalajara**. Quiniela de favoritos, sin pagos: diez peleas, tres main events, dos combates por persona, boleto personal, resultados agregados reales, perfiles e intros animadas de cara a cara. Diseño editorial negro, rojo y crema; tipografías y arte generado servidos localmente.
 
 ## Abrir localmente
 
@@ -49,7 +49,7 @@ Todo el arte público es generado: diez pósters en `web/public/images/posters/`
 
 El apartado independiente **Insights** (`#insights`) incluye los dos rivales de cada persona, estilo y claves editoriales, frase de campaña y apoyo real agregado entre sus dos peleas. La ficción editorial se identifica explícitamente; los conteos vienen de `/api/results`.
 
-No se muestra año, hora, sede ni cuenta regresiva: el usuario confirmó solamente “1 de diciembre”. `EVENT_ID` separa los votos de ediciones distintas. La nueva cartelera usa `posada-no-gays-02` para mantener aparte las quinielas anteriores de cinco peleas, sin borrarlas. En un despliegue existente, cambiar explícitamente `EVENT_ID` a ese valor y reiniciar.
+La fecha confirmada es el 18 de diciembre de 2026 a las 20:00, zona `America/Mexico_City` (UTC−06:00). La cuenta regresiva usa el instante absoluto `2026-12-18T20:00:00-06:00`, se actualiza cada segundo y se detiene visualmente en cero con “La noche ha llegado”; no cierra los votos automáticamente. Fecha y hora se editan en `api/src/event.ts`. `EVENT_ID` separa los votos de ediciones distintas. La nueva cartelera usa `posada-no-gays-02` para mantener aparte las quinielas anteriores de cinco peleas, sin borrarlas. En un despliegue existente, cambiar explícitamente `EVENT_ID` a ese valor y reiniciar.
 
 ## Votos y privacidad
 
