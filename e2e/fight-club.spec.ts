@@ -151,7 +151,7 @@ test("three main events, ten generated posters, all intros, profiles and mobile 
     .toBe(true);
   await page.getByRole("button", { name: "Ver foto generada de Bmo", exact: true }).click();
   await expect(page.getByRole("dialog", { name: "FUERA DEL RING / BMO" })).toBeVisible();
-  await expect(page.getByRole("link", { name: "DESCARGAR FOTO" })).toHaveAttribute("href", "/images/offring/bmo.webp");
+  await expect(page.getByRole("link", { name: "DESCARGAR FOTO" })).toHaveAttribute("href", "/images/offring/bmo.webp?v=offring-1");
   await page.keyboard.press("Escape");
   await page.locator(".offring-section").screenshot({ path: `artifacts/${info.project.name}-offring.png` });
   await page
